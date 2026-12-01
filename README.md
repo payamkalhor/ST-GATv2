@@ -33,7 +33,9 @@ be compatible. <Add the exact versions used.>
 The scripts read a visual graph dataset (VGD): a folder of molecular graphs with their target values.
 See https://github.com/aimat-lab/megan_multitask and the `visual_graph_datasets` package for how to
 create one from a CSV file. For single-task runs, the dataset contains a single target. The dataset
-files are not stored here. <Data availability: add the data repository (Zenodo DOI) here.>
+files are not stored here. The data (16 of the 19 tasks; the three Reaxys-derived datasets cannot be redistributed) are
+available on Zenodo: https://doi.org/10.5281/zenodo.24731798. A visual graph dataset can be created
+from them as described above.
 
 ## Running the code
 
