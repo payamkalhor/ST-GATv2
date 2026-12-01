@@ -1,6 +1,9 @@
 """
 This example shows how to train a KGCNN GATv2 for multitask graph regression application based on an
 existing "visual graph dataset".
+Written by Jonas Teufel (MIT License) and included, with his permission, in the repository of the
+multitask solubility study by Payam Kalhor. Modification: the dataset path is read from the
+VGD_PATH environment variable.
 """
 import os
 import warnings
