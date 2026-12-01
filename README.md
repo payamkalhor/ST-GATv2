@@ -30,11 +30,10 @@ be compatible. <Add the exact versions used.>
 
 ## Input data
 
-The scripts read a visual graph dataset, which is a folder of molecular graphs with their target
-values. It is created from the CSV files of the study with the dataset generation script
-`generate_multitask_visual_graph_dataset.py` of the
-[megan_multitask](https://github.com/aimat-lab/megan_multitask) repository. The dataset files are not
-stored here.
+The scripts read a visual graph dataset (VGD): a folder in which every molecule is stored as a graph
+(a JSON file) together with an image. It is created from a CSV file with one column of SMILES strings
+and one or more columns of target values, using the dataset generation tools described in the README of
+https://github.com/aimat-lab/megan_multitask. The dataset files are not stored here.
 
 ## Running the code
 
