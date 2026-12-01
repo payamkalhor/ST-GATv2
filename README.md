@@ -14,8 +14,7 @@ visual graph dataset (VGD) and evaluate it on a held-out test set. They are used
 neural network baseline in the study.The hyperparameters (number of message passing layers and units, attention heads, final MLP size,
 dropout rate, learning rate, batch size and epochs) were tuned manually from run to run and are set
 at the top of the script. The values in the script are the defaults of the last run, not necessarily
-those of every reported result. Each
-experiment is repeated for independent random train-test splits (80% train, 20% test).
+those of every reported result. Each experiment is repeated for independent random train-test splits (80% train, 20% test). 
 
 | File | Description |
 |---|---|
@@ -33,7 +32,7 @@ be compatible. <Add the exact versions used.>
 
 The scripts read a visual graph dataset, which is a folder of molecular graphs with their target
 values. It is created from the CSV files of the study with the dataset generation script
-`generate_multitask_visual_graph_dataset_19.py` of the
+`generate_multitask_visual_graph_dataset.py` of the
 [megan_multitask](https://github.com/aimat-lab/megan_multitask) repository. The dataset files are not
 stored here.
 
@@ -46,8 +45,8 @@ export VGD_PATH=/path/to/visual_graph_dataset
 python vgd_multitask_gnn__gatv2_multi.py
 ```
 
-<How the task is selected for a single-task run: for example, set TARGET_NAMES at the top of the
-script. Add the exact instruction.>
+The number of targets is set by `NUM_TARGETS` at the top of the script. `NUM_TARGETS = 1` runs a
+single-task experiment, with the name of the target in `TARGET_NAMES`.
 
 Results (metrics such as MSE and R², regression plots and a LaTeX table) are written to a results
 folder next to the script, created by `pycomex`.
