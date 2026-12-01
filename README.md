@@ -30,10 +30,10 @@ be compatible. <Add the exact versions used.>
 
 ## Input data
 
-The scripts read a visual graph dataset (VGD): a folder in which every molecule is stored as a graph
-(a JSON file) together with an image. It is created from a CSV file with one column of SMILES strings
-and one or more columns of target values, using the dataset generation tools described in the README of
-https://github.com/aimat-lab/megan_multitask. The dataset files are not stored here.
+The scripts read a visual graph dataset (VGD): a folder of molecular graphs with their target values.
+See https://github.com/aimat-lab/megan_multitask and the `visual_graph_datasets` package for how to
+create one from a CSV file. For single-task runs, the dataset contains a single target. The dataset
+files are not stored here. <Data availability: add the data repository (Zenodo DOI) here.>
 
 ## Running the code
 
