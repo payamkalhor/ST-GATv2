@@ -24,9 +24,9 @@ those of every reported result. Each experiment is repeated for independent rand
 ## Requirements
 
 Python with `graph_attention_student`, `kgcnn`, `pycomex`, `visual_graph_datasets`, TensorFlow/Keras,
-scikit-learn, Matplotlib and NumPy. The scripts use the experiment API of `pycomex` and both import
-styles that appear in it, so the versions of `pycomex`, `kgcnn` and `graph_attention_student` have to
-be compatible. <Add the exact versions used.>
+scikit-learn, Matplotlib and NumPy. The scripts use the functional experiment API of `pycomex` (`pycomex.functional.experiment`), so a
+`pycomex` release that provides it is required. `kgcnn` and `graph_attention_student` must be
+versions compatible with it and with the installed TensorFlow.
 
 ## Input data
 
