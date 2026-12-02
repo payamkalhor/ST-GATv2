@@ -27,6 +27,9 @@ Python with `graph_attention_student`, `kgcnn`, `pycomex`, `visual_graph_dataset
 scikit-learn, Matplotlib and NumPy. The scripts use the functional experiment API of `pycomex` (`pycomex.functional.experiment`), so a
 `pycomex` release that provides it is required. `kgcnn` and `graph_attention_student` must be
 versions compatible with it and with the installed TensorFlow.
+The exact package versions of the environment used for the experiments were not recorded. The
+upstream megan_multitask project requires `pycomex >= 0.9.2`, `graph-attention-student >= 0.11.0`
+and `visual-graph-datasets >= 0.11.0`.
 
 ## Input data
 
